@@ -4,10 +4,6 @@ import hr.fer.progi.ecosentry.korisnik.Korisnik;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
-/**
- * Unutar-aplikacijske obavijesti (npr. "Vaša prijava #124 je uvrštena u akciju čišćenja").
- * Mogu je koristiti i drugi moduli (akcije, nalozi).
- */
 @Service
 public class ObavijestService {
 
@@ -25,5 +21,10 @@ public class ObavijestService {
     @Transactional
     public void posaljiZaAkciju(Korisnik primatelj, Integer idAkcija, String poruka) {
         obavijesti.save(new Obavijest(primatelj, null, idAkcija, poruka));
+    }
+
+    @Transactional
+    public void posaljiOpcenitu(Korisnik primatelj, String poruka) {
+        obavijesti.save(new Obavijest(primatelj, null, null, poruka));
     }
 }
