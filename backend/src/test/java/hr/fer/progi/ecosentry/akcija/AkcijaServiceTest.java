@@ -131,7 +131,7 @@ class AkcijaServiceTest {
         assertSame(udruga, spremljena.getValue().getUdruga());
         assertEquals("Čišćenje nasipa", spremljena.getValue().getNaziv());
         assertEquals(10, spremljena.getValue().getMaxVolontera());
-        assertEquals(StatusAkcije.POKRENUTO, spremljena.getValue().getStatus());
+        assertEquals(StatusAkcije.PLANIRANA, spremljena.getValue().getStatus());
 
         // obje prijave su prebačene u AKCIJA_U_TIJEKU preko kolegine metode
         verify(prijavaService).promijeniStatus(eq(p1), eq(StatusPrijave.AKCIJA_U_TIJEKU), eq(voditelj), any());

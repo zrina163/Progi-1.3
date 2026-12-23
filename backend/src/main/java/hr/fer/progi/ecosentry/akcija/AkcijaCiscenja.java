@@ -41,7 +41,7 @@ public class AkcijaCiscenja {
 
     @Enumerated(EnumType.STRING)
     @Column(nullable = false)
-    private StatusAkcije status = StatusAkcije.POKRENUTO;
+    private StatusAkcije status = StatusAkcije.PLANIRANA;
 
 
     private String googleEventId = null;
