@@ -22,6 +22,9 @@ public class Korisnik {
 
     private boolean blokiran;
 
+    // soft delete flag true ako je korisnik obrisan
+    private boolean obrisan;
+
     public Integer getIdKorisnik() { return idKorisnik; }
 
     public String getOidcSub() { return oidcSub; }
@@ -38,4 +41,7 @@ public class Korisnik {
 
     public boolean isBlokiran() { return blokiran; }
     public void setBlokiran(boolean blokiran) { this.blokiran = blokiran; }
+
+    public boolean isObrisan() { return obrisan; }
+    public void setObrisan(boolean obrisan) { this.obrisan = obrisan; }
 }
