@@ -6,6 +6,7 @@ CREATE TABLE KORISNIK
   email VARCHAR(255),
   uloga VARCHAR(20) NOT NULL DEFAULT 'GRADANIN',
   blokiran BOOLEAN NOT NULL DEFAULT FALSE,
+  obrisan BOOLEAN NOT NULL DEFAULT FALSE,   -- dodano u migraciji 2026-12-26-korisnik-obrisan.sql za soft delete korisnika
   PRIMARY KEY (idKorisnik),
   UNIQUE (oidcSub),
   CHECK (uloga IN ('GRADANIN', 'EKO_UDRUGA', 'KOMUNALNI_REDAR'))
