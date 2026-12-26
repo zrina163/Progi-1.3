@@ -10,6 +10,7 @@ public interface ObavijestRepository extends JpaRepository<Obavijest, Integer> {
 
     Optional<Obavijest> findByIdObavijestAndKorisnikIdKorisnik(Integer idObavijest, Integer idKorisnik);
 
-    /** Broj nepročitanih - za bedž u navigaciji (/api/me). */
     long countByKorisnikIdKorisnikAndProcitanaFalse(Integer idKorisnik);
+
+    void deleteByKorisnikIdKorisnik(Integer idKorisnik);
 }
